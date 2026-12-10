@@ -32,34 +32,30 @@
     foaf:fundedBy <https://www.forskningsradet.no/> .
 
 
-
-
 :contactPoint a owl:ObjectProperty ;
     skos:definition "Relate a resource to an agent that is responsible for, or can be contacted about the resource."@en ;
-    skos:prefLabel: "contactPoint"@en ;
+    skos:prefLabel "contactPoint"@en ;
     rdfs:isDefinedBy <https://w3id.org/emmo/domain/datadoc#> ;
     rdfs:range foaf:Agent .
 
 :conformance a owl:ObjectProperty ;
     skos:definition "Whether the annotation is mandatory, recommended or optional."@en ;
-    skos:prefLabel: "conformance"@en ;
+    skos:prefLabel "conformance"@en ;
     vann:usageNote "It MUST take one of the values 'ddoc:mandatory', 'ddoc:recommended' or 'ddoc:optional'."@en ;
     rdfs:isDefinedBy <https://w3id.org/emmo/domain/datadoc#> ;
     rdfs:range :ConformanceLevel .
 
 :curator a owl:ObjectProperty ;
     skos:definition "Relates a resource to an agent that curated the resource."@en ;
-    skos:prefLabel: "curator"@en ;
+    skos:prefLabel "curator"@en ;
     rdfs:isDefinedBy <https://w3id.org/emmo/domain/datadoc#> ;
     rdfs:range foaf:Agent .
 
 :curationDate a owl:DatatypeProperty ;
     skos:definition "Date and time of curation of a resource."@en ;
-    skos:prefLabel: "curationDate"@en ;
+    skos:prefLabel "curationDate"@en ;
     rdfs:isDefinedBy <https://w3id.org/emmo/domain/datadoc#> ;
     rdfs:range xsd:dateTime .
-
-
 
 
 :ConformanceLevel a owl:Class ;

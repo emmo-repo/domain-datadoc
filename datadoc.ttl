@@ -1,0 +1,83 @@
+@prefix : <https://w3id.org/emmo/domain/datadoc#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix emmo: <https://w3id.org/emmo#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@base <https://w3id.org/emmo/domain/datadoc#> .
+
+<https://w3id.org/emmo/domain/datadoc>
+    rdf:type owl:Ontology ;
+    owl:versionIRI <https://w3id.org/emmo/domain/datadoc/0.3.1> ;
+    owl:imports <https://w3id.org/emmo/domain/datadoc/dependencies> ;
+    dcterms:abstract """The Data Documentation Domain Ontology (DDOC) defines common terms that cannot be found in standard W3C vocabularies."""@en ;
+    dcterms:created "10-12-2026" ;
+    dcterms:creator
+        <https://orcid.org/0000-0002-1560-809X> ,
+        <https://orcid.org/0000-0001-8869-3718> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/legalcode> ;
+    dcterms:title "Data Documentation Domain Ontology"@en ;
+    #bibo:doi <https://doi.org/10.5281/zenodo.7966659> ;
+    bibo:status <http://purl.org/adms/status/UnderDevelopment> ;
+    vann:preferredNamespacePrefix "ddoc" ;
+    vann:preferredNamespaceUri "https://w3id.org/emmo/domain/datadoc" ;
+    rdfs:label "DDOC" ;
+    owl:versionInfo "0.3.1"@en ;
+    foaf:fundedBy <https://www.forskningsradet.no/> .
+
+
+
+
+:contactPoint a owl:ObjectProperty ;
+    skos:definition "Relate a resource to an agent that is responsible for, or can be contacted about the resource."@en ;
+    skos:prefLabel: "contactPoint"@en ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/domain/datadoc#> ;
+    rdfs:range foaf:Agent .
+
+:conformance a owl:ObjectProperty ;
+    skos:definition "Whether the annotation is mandatory, recommended or optional."@en ;
+    skos:prefLabel: "conformance"@en ;
+    vann:usageNote "It MUST take one of the values 'ddoc:mandatory', 'ddoc:recommended' or 'ddoc:optional'."@en ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/domain/datadoc#> ;
+    rdfs:range :ConformanceLevel .
+
+:curator a owl:ObjectProperty ;
+    skos:definition "Relates a resource to an agent that curated the resource."@en ;
+    skos:prefLabel: "curator"@en ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/domain/datadoc#> ;
+    rdfs:range foaf:Agent .
+
+:curationDate a owl:DataProperty ;
+    skos:definition "Date and time of curation of a resource."@en ;
+    skos:prefLabel: "curationDate"@en ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/domain/datadoc#> ;
+    rdfs:range xsd:dateTime .
+
+
+
+
+:ConformanceLevel a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    skos:definition "The class of conformance levels. Includes the following individuals: `ddoc:mandatory`, `ddoc:recommended` and `ddoc:optional`."@en ;
+    skos:prefLabel "ConformanceLevel"@en .
+
+:mandatory a :ConformanceLevel, owl:NamedIndividual ;
+    skos:definition "Indicates that an annotation is mandatory."
+    skos:prefLabel "mandatory"@en ;
+    vann:usageNote "It should be considered an error if the annotation is missing."@en .
+
+:recommended a :ConformanceLevel, owl:NamedIndividual ;
+    skos:definition "Indicates that an annotation is recommended."@en ;
+    skos:prefLabel "recommended"@en ;
+    vann:usageNote "Tools will often raise a warning if the annotation is missing."@en .
+
+:optional a :ConformanceLevel, owl:NamedIndividual ;
+    skos:definition "Indicates that an annotation is optional."@en ;
+    skos:prefLabel "optional"@en ;
+    vann:usageNote "It is fully accepted if the annotation is missing."@en .

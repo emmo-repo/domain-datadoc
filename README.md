@@ -7,8 +7,7 @@
 
 Data Documentation Domain Ontology (DDOC)
 =========================================
-The Data Documentation Domain Ontology defines common terms that cannot be found in
-standard W3C vocabularies.
+The Data Documentation Domain Ontology defines common terms that cannot be found in standard W3C vocabularies.
 
 
 

@@ -1,10 +1,28 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
 
 <https://w3id.org/emmo/domain/datadoc/dependencies> rdf:type owl:Ontology ;
     owl:versionIRI <https://w3id.org/emmo/domain/datadoc/0.3.1/dependencies> .
 
-# SKOS annotation properties used by DDOC
+# Annotation properties from external vocabularies used by DDOC
 skos:prefLabel a owl:AnnotationProperty .
 skos:definition a owl:AnnotationProperty .
+
+dcterms:abstract a owl:AnnotationProperty .
+dcterms:created a owl:AnnotationProperty .
+dcterms:creator a owl:AnnotationProperty .
+dcterms:license a owl:AnnotationProperty .
+dcterms:title a owl:AnnotationProperty .
+
+bibo:status a owl:AnnotationProperty .
+
+vann:preferredNamespacePrefix a owl:AnnotationProperty .
+vann:preferredNamespaceUri a owl:AnnotationProperty .
+vann:usageNote a owl:AnnotationProperty .
+
+foaf:fundedBy a owl:AnnotationProperty .

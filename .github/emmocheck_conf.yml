@@ -3,3 +3,9 @@
 ignore_namespace:
   # Remove this if you want to check the EMMO ontology itself
   - https://w3id.org/emmo#
+
+skip:
+  # Temporarily skipped: test_description in EMMOntoPy master requires
+  # emmo:elucidation, emmo:definition and emmo:conceptualisation to all be
+  # declared. Remove when the fix is merged into EMMOntoPy master.
+  - test_description

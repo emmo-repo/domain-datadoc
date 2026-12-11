@@ -1,4 +1,4 @@
-ONTOLOGY_NAME: domain-datadoc
+ONTOLOGY_NAME: datadoc
 ONTOLOGY_PREFIX: ddoc
 ONTOLOGY_IRI: https://w3id.org/emmo/domain/datadoc#
 GIT_REPOSITORY: emmo-repo/domain-datadoc

@@ -1,0 +1,5 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+<https://w3id.org/emmo/domain/datadoc/dependencies> a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/emmo/domain/datadoc/0.3.1/dependencies> .
+

@@ -1,6 +1,6 @@
 ONTOLOGY_NAME: datadoc
 ONTOLOGY_PREFIX: ddoc
-ONTOLOGY_IRI: https://w3id.org/emmo/domain/datadoc#
+ONTOLOGY_IRI: https://w3id.org/emmo/domain/datadoc
 GIT_REPOSITORY: emmo-repo/domain-datadoc
 GIT_BASE_URL: github.com
 BUILD_DIR: build
